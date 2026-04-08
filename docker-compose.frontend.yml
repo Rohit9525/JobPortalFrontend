@@ -1,0 +1,24 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# TalentBridge — Add this service to your existing docker-compose.yml
+# OR use this as a standalone frontend-only compose file
+# ─────────────────────────────────────────────────────────────────────────────
+
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: talentbridge-frontend
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    depends_on:
+      - api-gateway
+    networks:
+      - talentbridge-net
+    environment:
+      - VITE_API_BASE_URL=http://api-gateway:8080
+
+networks:
+  talentbridge-net:
+    external: true

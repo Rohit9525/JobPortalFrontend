@@ -1,0 +1,45 @@
+# ── Build outputs (rebuilt inside Docker) ─────────────────────────────────────
+node_modules/
+dist/
+build/
+.vite/
+
+# ── Git ────────────────────────────────────────────────────────────────────────
+.git/
+.gitignore
+.gitattributes
+
+# ── IDE / OS ──────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Logs ───────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# ── Env / secrets ──────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+.env.local
+.env.production.local
+
+# ── Test / coverage ────────────────────────────────────────────────────────────
+coverage/
+*.test.ts
+*.spec.ts
+__tests__/
+
+# ── Docs / CI ──────────────────────────────────────────────────────────────────
+*.md
+.github/
+Dockerfile*
+docker-compose*.yml
+
+# ── TypeScript incremental build cache ─────────────────────────────────────────
+*.tsbuildinfo
